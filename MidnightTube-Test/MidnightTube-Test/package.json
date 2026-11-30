@@ -1,0 +1,11 @@
+{
+  "name": "midnighttube-test",
+  "appName": "MidnightTube Test",
+  "version": "0.1.0",
+  "description": "A reversible CSS injection test for the TizenTube YouTube TV page.",
+  "packageType": "mods",
+  "websiteURL": "https://youtube.com/tv?additionalDataUrl=http%3A%2F%2Flocalhost%3A8085%2Fdial%2Fapps%2FYouTube",
+  "main": "inject.js",
+  "author": "Local custom theme",
+  "license": "MIT"
+}
